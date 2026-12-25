@@ -1,0 +1,52 @@
+# Romakase for Omarchy
+
+Romakase is a dark theme with the colors of a sushi counter: nori, rice, salmon, egg, wasabi and soy. The palette comes from [RomakaseOS](https://bjarneo.github.io/romakase/), a retro gaming OS for PCs and handhelds.
+
+[![The five Romakase wallpapers](screenshots/gallery.webp)](screenshots/gallery.webp)
+
+## Install
+
+```sh
+omarchy theme install https://github.com/bjarneo/omarchy-romakase-theme.git
+```
+
+To apply this theme again, run `omarchy theme set romakase`.
+
+To select the next wallpaper, run `omarchy theme bg next`.
+
+## Wallpapers
+
+| Wallpaper | Scene |
+| --- | --- |
+| [Omakase](backgrounds/1-omakase.webp) | A handheld console rides a sushi belt on a salmon plate, with game cartridges and nigiri behind it. |
+| [Sake Canyon](backgrounds/2-sake-canyon.webp) | A person with a lantern walks over sandstone that has the bands of fresh salmon. |
+| [Last Order](backgrounds/3-last-order.webp) | A sushi bar is open in the rain, and an arcade cabinet as tall as a mountain lights the clouds. |
+| [Wasabi Terraces](backgrounds/4-wasabi-terraces.webp) | Wasabi fields glow at night around a small hut with two lanterns. |
+| [Omarchy](backgrounds/5-omarchy.webp) | The Omarchy wordmark stands on the salmon stripes of the RomakaseOS site. |
+
+Each WebP image measures 6144 × 3456 pixels.
+
+## Intro
+
+The Omarchy wallpaper has an [intro](backgrounds/intros/5-omarchy.mp4). Seven letters ride in on a belt and stop at their places. The H.264 video runs for 5.25 seconds at 3840 × 2160 and 24 frames per second, and it ends on the exact wallpaper.
+
+To enable the intro, run `omarchy theme bg intro enable`. Hyprland animations must also be on.
+
+## Colors
+
+| Name | Color | Use |
+| --- | --- | --- |
+| Nori | `#0e1f1b` | Background |
+| Rice | `#f8faf6` | Bright text |
+| Salmon | `#ff6b4a` | Accent |
+| Egg | `#f2b632` | Yellow |
+| Wasabi | `#a9cb46` | Green |
+| Soy | `#5f8bf0` | Blue |
+
+Wasabi and soy differ from the site, where they are `#b9da4c` and `#3d6fe0`. Soy is lighter here so that blue text is easy to read on nori.
+
+## Preview
+
+The preview shows all five wallpapers in one picture. On your desktop, one wallpaper fills the screen.
+
+[![Omarchy in the Romakase theme with Cliamp, btop and pixeltop on diagonal slices of the five wallpapers](preview.png)](preview.png)
