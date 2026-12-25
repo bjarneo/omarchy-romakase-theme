@@ -16,21 +16,29 @@ To select the next wallpaper, run `omarchy theme bg next`.
 
 ## Wallpapers
 
-| Wallpaper | Scene |
-| --- | --- |
-| [Omakase](backgrounds/1-omakase.webp) | A handheld console rides a sushi belt on a salmon plate, with game cartridges and nigiri behind it. |
-| [Sake Canyon](backgrounds/2-sake-canyon.webp) | A person with a lantern walks over sandstone that has the bands of fresh salmon. |
-| [Last Order](backgrounds/3-last-order.webp) | A sushi bar is open in the rain, and an arcade cabinet as tall as a mountain lights the clouds. |
-| [Wasabi Terraces](backgrounds/4-wasabi-terraces.webp) | Wasabi fields glow at night around a small hut with two lanterns. |
-| [Omarchy](backgrounds/5-omarchy.webp) | The Omarchy wordmark stands on the salmon stripes of the RomakaseOS site. |
+| Wallpaper | Scene | Intro |
+| --- | --- | --- |
+| [Omakase](backgrounds/1-omakase.webp) | A handheld console rides a sushi belt on a salmon plate, with game cartridges and nigiri behind it. | [Play](backgrounds/intros/1-omakase.mp4) |
+| [Sake Canyon](backgrounds/2-sake-canyon.webp) | A person with a lantern walks over sandstone that has the bands of fresh salmon. | [Play](backgrounds/intros/2-sake-canyon.mp4) |
+| [Last Order](backgrounds/3-last-order.webp) | A sushi bar is open in the rain, and an arcade cabinet as tall as a mountain lights the clouds. | [Play](backgrounds/intros/3-last-order.mp4) |
+| [Wasabi Terraces](backgrounds/4-wasabi-terraces.webp) | Wasabi fields glow at night around a small hut with two lanterns. | [Play](backgrounds/intros/4-wasabi-terraces.mp4) |
+| [Omarchy](backgrounds/5-omarchy.webp) | The Omarchy wordmark stands on the salmon stripes of the RomakaseOS site. | [Play](backgrounds/intros/5-omarchy.mp4) |
 
 Each WebP image measures 6144 × 3456 pixels.
 
-## Intro
+## Intros
 
-The Omarchy wallpaper has an [intro](backgrounds/intros/5-omarchy.mp4). Seven letters ride in on a belt and stop at their places. The H.264 video runs for 5.25 seconds at 3840 × 2160 and 24 frames per second, and it ends on the exact wallpaper.
+Each wallpaper has an intro that ends on the exact wallpaper:
 
-To enable the intro, run `omarchy theme bg intro enable`. Hyprland animations must also be on.
+- **Omakase:** The belt carries the plates around the curve and stops with the console at the front.
+- **Sake Canyon:** The person walks along the crest while the sun goes down and the wind moves the sand.
+- **Last Order:** Rain falls in the lane. The arcade screen flashes one time, then it comes on and lights the mist.
+- **Wasabi Terraces:** The wind carries a wave of light up through the dark fields.
+- **Omarchy:** Seven letters ride in on a belt and stop at their places.
+
+Each H.264 video runs for 5.25 seconds at 3840 × 2160 and 24 frames per second, without sound.
+
+To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations must also be on.
 
 ## Colors
 
