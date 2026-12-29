@@ -26,6 +26,8 @@ To select the next wallpaper, run `omarchy theme bg next`.
 
 Each WebP image measures 6144 × 3456 pixels.
 
+For a wide screen, open [Pristine](https://bjarneo.github.io/pristine/#omakase), select a wallpaper and open **Download**. Each wallpaper has a 21:9 file of 5160 × 2160 pixels and a 32:9 file of 7680 × 2160 pixels.
+
 ## Intros
 
 Each wallpaper has an intro that ends on the exact wallpaper:
